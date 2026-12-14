@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Advanced Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <a href="index.html">Google Search</a>
+        <a href="image.html">Images</a>
+    </nav>
+
+    <header class="advanced-header">
+        <h1>
+            <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+        </h1>
+        <h2>Advanced Search</h2>
+    </header>
+
+    <main class="advanced-container">
+
+        <h3>Find pages with...</h3>
+
+        <form action="https://www.google.com/search" method="GET">
+
+            <div class="advanced-row">
+                <label for="all-words">all these words:</label>
+                <input
+                    type="text"
+                    id="all-words"
+                    name="as_q"
+                >
+            </div>
+
+            <div class="advanced-row">
+                <label for="exact-phrase">this exact word or phrase:</label>
+                <input
+                    type="text"
+                    id="exact-phrase"
+                    name="as_epq"
+                >
+            </div>
+
+            <div class="advanced-row">
+                <label for="any-words">any of these words:</label>
+                <input
+                    type="text"
+                    id="any-words"
+                    name="as_oq"
+                >
+            </div>
+
+            <div class="advanced-row">
+                <label for="none-words">none of these words:</label>
+                <input
+                    type="text"
+                    id="none-words"
+                    name="as_eq"
+                >
+            </div>
+
+            <div class="advanced-submit">
+                <input
+                    type="submit"
+                    value="Advanced Search"
+                >
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <span>Google Advanced Search - CS50W Project 0</span>
+    </footer>
+
+</body>
+</html>
